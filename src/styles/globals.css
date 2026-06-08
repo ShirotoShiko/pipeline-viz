@@ -1,0 +1,62 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.react-flow__edge-path {
+  stroke: #4a5568;
+  stroke-width: 2;
+}
+
+.react-flow__edge.animated .react-flow__edge-path {
+  stroke: #f6c90e;
+}
+
+.react-flow__edge-label {
+  font-size: 11px;
+  fill: #a0aec0;
+}
+
+.react-flow__controls {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  color: #8b949e;
+  fill: #8b949e;
+}
+
+.react-flow__controls-button:hover {
+  background: #21262d;
+  color: #e6edf3;
+  fill: #e6edf3;
+}
+
+.react-flow__minimap {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+}
+
+.react-flow__background {
+  background: #0d1117;
+}
+
+.react-flow__attribution {
+  display: none;
+}
